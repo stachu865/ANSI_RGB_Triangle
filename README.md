@@ -18,3 +18,4 @@ The program displays a triangle with a color gradient based on barycentric inter
 - Unicode-supporting font (e.g., Consolas, Cascadia Code)
 
 ## Compilation
+gcc main.c -o rbg-triangle
